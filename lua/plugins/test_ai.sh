@@ -12,6 +12,7 @@ set -uo pipefail
 # ============ 配置（从环境变量读取） ============
 RAW_BASE_URL="${MINUET_END_POINT:-}"
 API_KEY="${MINUET_API_KEY_RED:-}"
+echo $API_KEY
 
 if [ -z "$RAW_BASE_URL" ]; then
     echo "错误：未设置环境变量 MINUET_END_POINT" >&2

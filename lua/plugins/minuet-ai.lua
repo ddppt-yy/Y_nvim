@@ -29,14 +29,8 @@ return {
 				openai_compatible = {
 					api_key = "MINUET_API_KEY_RED",
 
-					name  = "DeepSeek-v4-Flash",
-					model = "deepseek-v4-flash",
-
-					-- name = "glm-4.7-fp8",
-					-- model = "glm-4.7-fp8",
-
-					-- name  = "gpt-5.6-luna",
-					-- model = "gpt-5.6-luna",
+					name  = "deepseek-v4-flash-fp8",
+					model = "deepseek-v4-flash-fp8",
 
 					end_point = os.getenv("MINUET_END_POINT") or "",
 					stream = true,
