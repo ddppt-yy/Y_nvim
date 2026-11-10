@@ -27,7 +27,7 @@ return {
 			request_timeout = 10,
 			provider_options = {
 				openai_compatible = {
-					api_key = "MINUET_API_KEY",
+					api_key = "MINUET_API_KEY_RED",
 
 					name  = "DeepSeek-v4-Flash",
 					model = "deepseek-v4-flash",
