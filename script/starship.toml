@@ -118,8 +118,8 @@ style = "bold yellow"
 disabled = false
 
 [character]
-success_symbol = "[➜](bold green) "
-error_symbol = "[✗](bold red) "
+success_symbol = "[➜](bold green)"
+error_symbol = "[✗](bold red)"
 
 [custom.zellij_status]
 command = '''bash -c 'if [ -n "$ZELLIJ" ]; then echo "   "; else echo ""; fi' '''
