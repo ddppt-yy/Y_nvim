@@ -8,6 +8,10 @@ return {
 		local config = {
 			provider = "openai_compatible",
 			n_completions = 1, -- recommend for local model for resource saving
+				-- No text, a curl timeout, or an upstream error is a normal miss.
+				-- Minuet reports these through vim.notify; blink stays silent.
+				-- Set this back to "error" while debugging the provider.
+				notify = false,
 			-- I recommend beginning with a small context window size and incrementally
 			-- expanding it, depending on your local computing power. A context window
 			-- of 512, serves as an good starting point to estimate your computing
