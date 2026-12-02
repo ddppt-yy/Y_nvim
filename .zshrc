@@ -155,9 +155,9 @@ source ~/minuet-ai.env.zsh
 git config --add oh-my-zsh.hide-dirty 1 
 git config --add oh-my-zsh.hide-status 1 
 
-#eval $(thefuck --alias)
-## You can use whatever you want as an alias, like for Mondays:
-#eval $(thefuck --alias FUCK)
+# 写入 ~/.zshrc 或者 ~/.bashrc
+export EDITOR="/usr/sbin/nvim"
+export VISUAL="/usr/sbin/nvim"
 
 
 export NVM_DIR="$HOME/.nvm"
